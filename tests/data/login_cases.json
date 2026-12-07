@@ -1,0 +1,14 @@
+[
+  {
+    "id": "standard-user-can-login",
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "expected": "success"
+  },
+  {
+    "id": "locked-user-is-rejected",
+    "username": "locked_out_user",
+    "password": "secret_sauce",
+    "expected": "locked"
+  }
+]
